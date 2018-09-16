@@ -32,6 +32,13 @@ Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRI
 
 OpenDaylight Beryllium-SR2/re-9uild
 https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integration/distribution-karaf/0.4.2-Beryllium-SR2/distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
+# tar xzf distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
+# cd distribution-karaf-0.4.2-Beryllium-SR2/
+# bin/karaf
+Abrir uma nova janela do putty
+apt-get install nmap
+
+
 Video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
 
 
