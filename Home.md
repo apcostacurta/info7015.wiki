@@ -30,5 +30,18 @@ c.*  Para realizar a primeira configuração do Mininet
     • ssh mininet@192.168.X.X (replace with your host-only IP address)
 Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
 
+OpenDaylight Beryllium-SR2/re-9uild
+https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integration/distribution-karaf/0.4.2-Beryllium-SR2/distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
+Video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
+
+
+Open JDK - apt-get install openjdk-1-jdk
+apt-get install maven
+
+
+
+
+
+
 **# Steps to Reproduce**
 **# References**
