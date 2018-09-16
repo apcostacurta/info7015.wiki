@@ -3,7 +3,7 @@ Intel Core i7 -7500U CPU 2.90 GHZ
 8GB RAM
 Windows 10 Home single Languege - 64bit
 
-# 2. Preparacao do Ambiente
+# 2. Preparacao do Ambiente Mininet
 a.*  Download and Install VirtualBox, a virtualization platform.
 O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no link: https://download.virtualbox.org/virtualbox/5.2.18/VirtualBox-5.2.18-124319-Win.exe
 
@@ -32,11 +32,13 @@ Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRI
 
 OpenDaylight Beryllium-SR2/re-9uild
 https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integration/distribution-karaf/0.4.2-Beryllium-SR2/distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
-# tar xzf distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
-# cd distribution-karaf-0.4.2-Beryllium-SR2/
-# bin/karaf
+tar xzf distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
+cd distribution-karaf-0.4.2-Beryllium-SR2/
+bin/karaf
 Abrir uma nova janela do putty
 apt-get install nmap
+https://github.com/ken1ma/opendaylight-playground/wiki/Beryllium-SR2
+
 
 video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
 http://www.brianlinkletter.com/using-the-opendaylight-sdn-controller-with-the-mininet-network-emulator/
