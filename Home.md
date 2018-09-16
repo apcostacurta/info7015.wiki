@@ -38,9 +38,8 @@ https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integratio
 Abrir uma nova janela do putty
 apt-get install nmap
 
-
-Video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
-
+video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
+http://www.brianlinkletter.com/using-the-opendaylight-sdn-controller-with-the-mininet-network-emulator/
 
 Open JDK - apt-get install openjdk-1-jdk
 apt-get install maven
