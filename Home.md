@@ -4,13 +4,13 @@ Intel Core i7 -7500U CPU 2.90 GHZ
 Windows 10 Home single Languege - 64bit
 
 # 2. Preparacao do Ambiente Mininet
-a.*  Download and Install VirtualBox, a virtualization platform.
+*a.  Download and Install VirtualBox, a virtualization platform.
 O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no link: https://download.virtualbox.org/virtualbox/5.2.18/VirtualBox-5.2.18-124319-Win.exe
 
-b* . Download the Mininet Ubuntu VM (64bit). 
+*b . Download the Mininet Ubuntu VM (64bit). 
 	Feito o download da imagem da Maquina virtual do Mininet 2.2.2 para Ubuntu 14.04 LTS 64 bits  no link: https://github.com/mininet/mininet/releases/download/2.2.2/mininet-2.2.2-170321-ubuntu-14.04.4-server-amd64.zip\
 
-c.*  Para realizar a primeira configuração do Mininet 
+*c.  Para realizar a primeira configuração do Mininet 
     • Enable host-only network: On VirtualBox go to Preferences->Network->Host-only Networks and add a host-only network adapter (vboxnet0).
     • Import VM: On VirtualBox, go to File->Import Appliance and select the .ovf file from your unzipped folder. Follow the steps to create your VM.
     • Enable host-only adapter : On your newly created VM, go to Settings->Network->Adapter 2 and add a host-only-network adapter (using vboxnet0).
