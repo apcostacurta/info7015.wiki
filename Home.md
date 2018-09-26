@@ -9,11 +9,14 @@ O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no li
 ## b . Download the Mininet Ubuntu VM (64bit). 
 	Feito o download da imagem da Maquina virtual do Mininet 2.2.2 para Ubuntu 14.04 LTS 64 bits  no link: https://github.com/mininet/mininet/releases/download/2.2.2/mininet-2.2.2-170321-ubuntu-14.04.4-server-amd64.zip\
 ## c.  Para realizar a primeira configuração do Mininet 
-    ### •  Habilitar host-only network em preferencias no VirtualBox: 
+    •  Habilitar host-only network em preferencias no VirtualBox: 
          Preferences->Network->Host-only Networks 
          Adicionar -> host-only network adapter (vboxnet0).
-    ### • Import VM: On VirtualBox, go to File->Import Appliance and select the .ovf file from your unzipped folder. Follow the steps to create your VM.
-    • Enable host-only adapter : On your newly created VM, go to Settings->Network->Adapter 2 and add a host-only-network adapter (using vboxnet0).
+    • Importar arquivo da VM no VirtualBox
+         File->Import Appliance e seleciona o arquivo .ovf
+         Seguir os passo para criar a VM.
+    • Habilitar host-only adapter : On your newly created VM, go to 
+         Settings->Network->Adapter 2 and add a host-only-network adapter (using vboxnet0).
     • Start and login in your VM. When prompt login using mininet/mininet as user/password.
     • Check the available networks in your VM by typing “ifconfig”.
     • You should see both eth0 and eth1. One should have a 192.168.X.X (host-only) and the other 10.0.X.X (NATted). If one of the two is missing, run “sudo dhclient ethX” (replace with eth0 or eth1).
@@ -28,7 +31,7 @@ O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no li
     • pip install termcolor
     • SSH into your VM: Go back to your laptop. Open a terminal (Windows users try putty), and try to connect to your VM through ssh.
     • ssh mininet@192.168.X.X (replace with your host-only IP address)
-Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
+    • Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
 
 OpenDaylight Beryllium-SR2/re-9uild
 https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integration/distribution-karaf/0.4.2-Beryllium-SR2/distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
