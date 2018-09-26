@@ -33,12 +33,12 @@
 1. ssh mininet@192.168.X.X (replace with your host-only IP address)
 * Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
 # 3. Instalacao do JDK
-apt-get install openjdk-1-jdk maven default-jre-headless nmap
+apt-get install openjdk-1-jdk maven default-jre-headless nmap bwm-ng
 Set the JAVA_HOME environment variable. Edit the bashrc file
 nano ~/.bashrc
 Add the following line to the bashrc file:
 export JAVA_HOME=/usr/lib/jvm/default-java
-Then run the file:
+Then run the file:a
 brian@odl:~$ source ~/.bashrc
 
 # 4. Instalacao do OpenDaylight Beryllium-SR2/re-9uild
