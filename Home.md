@@ -33,7 +33,13 @@
 1. ssh mininet@192.168.X.X (replace with your host-only IP address)
 * Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
 # 3. Instalacao do JDK
-apt-get install openjdk-1-jdk maven
+apt-get install openjdk-1-jdk maven default-jre-headless nmap
+Set the JAVA_HOME environment variable. Edit the bashrc file
+nano ~/.bashrc
+Add the following line to the bashrc file:
+export JAVA_HOME=/usr/lib/jvm/default-java
+Then run the file:
+brian@odl:~$ source ~/.bashrc
 
 # 4. Instalacao do OpenDaylight Beryllium-SR2/re-9uild
 
@@ -43,8 +49,8 @@ Fonte https://github.com/ken1ma/opendaylight-playground/wiki/Beryllium-SR2
 tar xzf distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
 cd distribution-karaf-0.4.2-Beryllium-SR2/
 bin/karaf
-Abrir uma nova janela do putty
-apt-get install nmap
+feature:install odl-restconf odl-l2switch-switch odl-mdsal-apidocs odl-dlux-all
+
 
 * video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
 http://www.brianlinkletter.com/using-the-opendaylight-sdn-controller-with-the-mininet-network-emulator/
