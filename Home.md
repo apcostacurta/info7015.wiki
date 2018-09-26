@@ -1,7 +1,5 @@
 # **1. Plataforma:**
-Intel Core i7 -7500U CPU 2.90 GHZ
-8GB RAM
-Windows 10 Home single Languege - 64bit
+* Intel Core i7 -7500U CPU 2.90 GHZ - 8GB RAM - Windows 10 Home single Languege - 64bit
 
 # 2. Preparacao do Ambiente Mininet
 ## a.  Download and Install VirtualBox, a virtualization platform.
