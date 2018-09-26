@@ -30,6 +30,8 @@ O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no li
       apt-get update
       apt-get upgrade
     • Download a necessary tool for Python plotting: 
+apt-get install python-maplotlib
+apt-get install python-pip
     • • Download termcolor, a Python package for color formatting in terminal:
     • pip install termcolor
     • SSH into your VM: Go back to your laptop. Open a terminal (Windows users try putty), and try to connect to your VM through ssh.
