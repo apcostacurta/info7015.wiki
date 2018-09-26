@@ -4,7 +4,7 @@ Intel Core i7 -7500U CPU 2.90 GHZ
 Windows 10 Home single Languege - 64bit
 
 # 2. Preparacao do Ambiente Mininet
-*a.  Download and Install VirtualBox, a virtualization platform.
+## a.  Download and Install VirtualBox, a virtualization platform.
 O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no link: https://download.virtualbox.org/virtualbox/5.2.18/VirtualBox-5.2.18-124319-Win.exe
 
 *b . Download the Mininet Ubuntu VM (64bit). 
