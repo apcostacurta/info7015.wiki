@@ -19,19 +19,19 @@
 7. Existiram eth0: 192.168.56.101 (host-only), eth1: 10.0.2.15 (NATted). 
 8. If one of the two is missing, run “sudo dhclient ethX” (replace with eth0 or eth1).
 9. Check again with ifconfig. Write down the IP address for host-only - it should be something like 192.168.56.101. You’ll use this to SSH to your VM shortly.
-    • Verificar se o acesso com internet esta ok, executando o comando `ping google.com`
-    • realizar a atualizacao do Ubuntu 
-      sudo su
-      apt-get update
-      apt-get upgrade
-    • Download a necessary tool for Python plotting: 
-apt-get install python-matplotlib
-apt-get install python-pip
-    • • Download termcolor, a Python package for color formatting in terminal:
-    • pip install termcolor
-    • SSH into your VM: Go back to your laptop. Open a terminal (Windows users try putty), and try to connect to your VM through ssh.
-    • ssh mininet@192.168.X.X (replace with your host-only IP address)
-    • Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
+* Verificar se o acesso com internet esta ok, executando o comando `ping google.com`
+* realizar a atualizacao do Ubuntu 
+1. sudo su
+2.       apt-get update
+3.       apt-get upgrade
+* Download a necessary tool for Python plotting: 
+1. apt-get install python-matplotlib
+2. apt-get install python-pip
+* Download termcolor, a Python package for color formatting in terminal:
+1. pip install termcolor
+* SSH into your VM: Go back to your laptop. Open a terminal (Windows users try putty), and try to connect to your VM through ssh.
+1. ssh mininet@192.168.X.X (replace with your host-only IP address)
+* Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
 
 # 3. Instalacao do OpenDaylight Beryllium-SR2/re-9uild
 
