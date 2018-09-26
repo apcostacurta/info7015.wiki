@@ -28,7 +28,7 @@
       apt-get update
       apt-get upgrade
     • Download a necessary tool for Python plotting: 
-apt-get install python-maplotlib
+apt-get install python-matplotlib
 apt-get install python-pip
     • • Download termcolor, a Python package for color formatting in terminal:
     • pip install termcolor
