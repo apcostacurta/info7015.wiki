@@ -60,4 +60,10 @@ http://www.brianlinkletter.com/using-the-opendaylight-sdn-controller-with-the-mi
 
 
 **# Steps to Reproduce**
+1. Run “git clone https://github.com/ctuong/CS244.git ”
+2. Run “cd CS244”
+3. Run “sudo sh install.sh”
+4. Run “sudo sh run.sh”
+
+
 **# References**
