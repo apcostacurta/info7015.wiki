@@ -10,8 +10,11 @@ O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no li
 	Feito o download da imagem da Maquina virtual do Mininet 2.2.2 para Ubuntu 14.04 LTS 64 bits  no link: https://github.com/mininet/mininet/releases/download/2.2.2/mininet-2.2.2-170321-ubuntu-14.04.4-server-amd64.zip\
 ## c.  Para realizar a primeira configuração do Mininet 
     •  Habilitar host-only network em preferencias no VirtualBox: 
-         Preferences->Network->Host-only Networks 
-         Adicionar -> host-only network adapter (vboxnet0).
+         Arquivo -> Preferencias -> Rede -> Rede NAT -> NatNetwork
+         Configuracoes -> Rede -> Adaptador 2
+             Habilitar Placa de Rede
+              Conectado a Placa de rede exclusiva de Hospedeiro (host-only)
+              Nome: Virtualbox Host-only Ethernet  Adaptar
     • Importar arquivo da VM no VirtualBox
          File->Import Appliance e seleciona o arquivo .ovf
          Seguir os passo para criar a VM.
