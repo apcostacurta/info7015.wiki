@@ -7,21 +7,18 @@
 ## b . Download the Mininet Ubuntu VM (64bit). 
 * Feito o download da imagem da Maquina virtual do Mininet 2.2.2 para Ubuntu 14.04 LTS 64 bits  no link: https://github.com/mininet/mininet/releases/download/2.2.2/mininet-2.2.2-170321-ubuntu-14.04.4-server-amd64.zip\
 ## c.  Para realizar a primeira configuração do Mininet 
-•  Importar arquivo da VM no VirtualBox
-         File->Import Appliance e seleciona o arquivo .ovf
-         Seguir os passo para criar a VM.
-•  Habilitar host-only network em preferencias no VirtualBox: 
-           Configuracoes -> Rede -> Adaptador 2
-           Habilitar Placa de Rede
-           Conectado a Placa de rede exclusiva de Hospedeiro (host-only)
-           Nome: Virtualbox Host-only Ethernet  Adaptar
-    • Iniciar a VM e realizar o login usurio:mininet senha:mininet.
-    • Verificar as redes disponiveis na VM  executando o comando “ifconfig”.
-    • Existiram eth0 and eth1. 
-          192.168.56.101 (host-only)
-          10.0.2.15 (NATted). 
-          If one of the two is missing, run “sudo dhclient ethX” (replace with eth0 or eth1).
-    • Check again with ifconfig. Write down the IP address for host-only - it should be something like 192.168.56.101. You’ll use this to SSH to your VM shortly.
+* Importar arquivo da VM no VirtualBox
+1. File->Import Appliance e seleciona o arquivo .ovf
+* Habilitar host-only network em preferencias no VirtualBox: 
+1. Configuracoes -> Rede -> Adaptador 2
+2. Habilitar Placa de Rede
+3. Conectado a Placa de rede exclusiva de Hospedeiro (host-only)
+4. Nome: Virtualbox Host-only Ethernet  Adaptar
+5. Iniciar a VM e realizar o login usurio:mininet senha:mininet.
+6. Verificar as redes disponiveis na VM  executando o comando “ifconfig”.
+7. Existiram eth0: 192.168.56.101 (host-only), eth1: 10.0.2.15 (NATted). 
+8. If one of the two is missing, run “sudo dhclient ethX” (replace with eth0 or eth1).
+9. Check again with ifconfig. Write down the IP address for host-only - it should be something like 192.168.56.101. You’ll use this to SSH to your VM shortly.
     • Verificar se o acesso com internet esta ok, executando o comando `ping google.com`
     • realizar a atualizacao do Ubuntu 
       sudo su
