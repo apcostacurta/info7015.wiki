@@ -35,8 +35,8 @@ O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no li
 
 # Instalacao do OpenDaylight Beryllium-SR2/re-9uild
 
-* * Fonte: https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integration/distribution-karaf/0.4.2-Beryllium-SR2/distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
-* * Passos:
+*Fonte: https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integration/distribution-karaf/0.4.2-Beryllium-SR2/distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
+*Passos:
 Fonte https://github.com/ken1ma/opendaylight-playground/wiki/Beryllium-SR2
 tar xzf distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
 cd distribution-karaf-0.4.2-Beryllium-SR2/
