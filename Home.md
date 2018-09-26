@@ -44,12 +44,10 @@ bin/karaf
 Abrir uma nova janela do putty
 apt-get install nmap
 
-
-
-video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
+* video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
 http://www.brianlinkletter.com/using-the-opendaylight-sdn-controller-with-the-mininet-network-emulator/
 
-Open JDK - apt-get install openjdk-1-jdk
+* Open JDK - apt-get install openjdk-1-jdk
 apt-get install maven
 
 
