@@ -33,14 +33,17 @@ O Download do Virtual Box versão 5.2.18 para Windows pode ser realizado o no li
     • ssh mininet@192.168.X.X (replace with your host-only IP address)
     • Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
 
-OpenDaylight Beryllium-SR2/re-9uild
-https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integration/distribution-karaf/0.4.2-Beryllium-SR2/distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
+# Instalacao do OpenDaylight Beryllium-SR2/re-9uild
+
+* * Fonte: https://nexus.opendaylight.org/content/groups/public/org/opendaylight/integration/distribution-karaf/0.4.2-Beryllium-SR2/distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
+* * Passos:
+Fonte https://github.com/ken1ma/opendaylight-playground/wiki/Beryllium-SR2
 tar xzf distribution-karaf-0.4.2-Beryllium-SR2.tar.gz
 cd distribution-karaf-0.4.2-Beryllium-SR2/
 bin/karaf
 Abrir uma nova janela do putty
 apt-get install nmap
-https://github.com/ken1ma/opendaylight-playground/wiki/Beryllium-SR2
+
 
 
 video explicativo da instalacao - https://www.youtube.com/watch?v=K5E6_eik23k
