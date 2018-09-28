@@ -55,14 +55,11 @@ feature:install odl-restconf odl-l2switch-switch odl-mdsal-apidocs odl-dlux-all
 http://www.brianlinkletter.com/using-the-opendaylight-sdn-controller-with-the-mininet-network-emulator/
 
 
-
-
-
-**# Steps to Reproduce**
+# 5. Passos para reproduzir
 1. Run “git clone https://github.com/ctuong/CS244.git ”
 2. Run “cd CS244”
 3. Run “sudo sh install.sh”
 4. Run “sudo sh run.sh”
 
 
-**# References**
+# 6. Referencias 
