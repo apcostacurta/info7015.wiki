@@ -20,26 +20,25 @@
 8. If one of the two is missing, run “sudo dhclient ethX” (replace with eth0 or eth1).
 9. Check again with ifconfig. Write down the IP address for host-only - it should be something like 192.168.56.101. You’ll use this to SSH to your VM shortly.
 * Verificar se o acesso com internet esta ok, executando o comando `ping google.com`
-* realizar a atualizacao do Ubuntu 
+* Realizar a atualização do Ubuntu: 
 1. sudo su
 2.       apt-get update
 3.       apt-get upgrade
-* Download a necessary tool for Python plotting: 
+* Download ferramentas necessárias para plotar com Python: 
 1. apt-get install python-matplotlib
 2. apt-get install python-pip
-* Download termcolor, a Python package for color formatting in terminal:
+* Download termcolor:
 1. pip install termcolor
-* SSH into your VM: Go back to your laptop. Open a terminal (Windows users try putty), and try to connect to your VM through ssh.
-1. ssh mininet@192.168.X.X (replace with your host-only IP address)
+* SSH na sua maquina virtual: Abra um terminal (Windows ou putty), e tente conectar sua VM.
+1. ssh mininet@192.168.X.X (substitua pelo seu endereco IP)
 * Fonte:https://docs.google.com/document/d/15lUKK2PCL43EmRD4B0pJhiNSuusnWhiHpEgPRIGF918/pub
-# 3. Instalacao do JDK
-apt-get install openjdk-1-jdk maven default-jre-headless nmap bwm-ng
-Set the JAVA_HOME environment variable. Edit the bashrc file
-nano ~/.bashrc
-Add the following line to the bashrc file:
-export JAVA_HOME=/usr/lib/jvm/default-java
-Then run the file:a
-brian@odl:~$ source ~/.bashrc
+# 3. Instalação de pacotes adicionais (JDK, maven, bwm-ng, etc)
+* apt-get install openjdk-1-jdk maven default-jre-headless nmap bwm-ng
+* Incluir a variável de ambiente JAVA_HOME. 
+    1. Edite o arquivo bashrc
+    2. nano ~/.bashrc
+    3. Inclui as linhas no arquivo bashr: export JAVA_HOME=/usr/lib/jvm/default-java
+    4. source ~/.bashrc
 
 # 4. Instalacao do OpenDaylight Beryllium-SR2/re-9uild
 
